@@ -1,0 +1,5 @@
+{
+  "name": "Pomodoro Timer",
+  "description": "A responsive productivity web app featuring a To-Do List, a Pomodoro Timer, and a Tools panel. Designed for focus and organization with a clean, modern interface and collapsible side panels for a customizable workspace.",
+  "requestFramePermissions": []
+}
